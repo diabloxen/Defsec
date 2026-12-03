@@ -12,16 +12,8 @@ The original project was developed as a smart alarm system. Its scope has since 
 
 The system uses a Maker UNO microcontroller, an HC-SR04 ultrasonic sensor, a 16x2 LCD and a DFRobot TEL0126 Wi-Fi module.
 
-## 2. Project Aim
+## 2. How to Use 
 
-
-- Detect the presence of a person or object within a specified distance.
-- Identify when something enters the detection zone.
-- Send an email notification when the proximity threshold is crossed.
-- Allow the system to be manually reset and re-armed.
-- Use an array to store and process multiple distance readings.
-
-T
 
 ## 3. Hardware Components
 
